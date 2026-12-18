@@ -26,7 +26,7 @@ SUB = ["Intensity rises", "", "Intensity declines", "Not estimated"]
 IND = [("EKC support", "Is a rise followed by\na decline supported?"),
        ("Breakpoint income", "At what income\ndoes it turn?"),
        ("Breakpoint timing", "How early in the\nobserved history?"),
-       ("Change after the breakpoint", "How much change per\ndoubling of income?")]
+       ("Decline after the breakpoint", "How much decline per\ndoubling of income?")]
 
 W, H = 7.2, 4.5
 fig = plt.figure(figsize=(W, H))
