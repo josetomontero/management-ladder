@@ -1,0 +1,9 @@
+"series","group","n","rho_below_0.9","rho_below_0.5","crosses_more_than_once","EKC","EKC_crosses_more_than_once","EKC_rho_below_0.9"
+"FAOmar","Global North",37,3,0,6,24,1,0
+"FAOmar","Global South",107,57,28,68,23,13,6
+"SAU","Global North",37,5,0,12,23,5,1
+"SAU","Global South",108,58,27,68,30,17,12
+"SAUeez","Global North",37,5,0,9,22,2,0
+"SAUeez","Global South",108,58,27,61,37,15,15
+"SAUeezDom","Global North",37,5,0,12,20,4,1
+"SAUeezDom","Global South",108,58,27,68,36,17,11

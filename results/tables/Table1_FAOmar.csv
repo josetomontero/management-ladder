@@ -1,0 +1,4 @@
+"Metric","n_GN","n_GS","GN_median","GN_IQR","GS_median","GS_IQR","HL_shift_GN_minus_GS","HL_CI95_lo","HL_CI95_hi","Wilcoxon_p"
+"Breakpoint income (USD)",24,23,21410,13490,6507,6026,14680,9816,20920,1.8e-05
+"Breakpoint timing (P_time)",24,23,0.5362,0.333,0.5517,0.2622,-0.05797,-0.2082,0.05383,0.287
+NA,24,23,-0.3503,0.3432,-0.1806,0.3155,-0.128,-0.2784,0.01412,0.0907

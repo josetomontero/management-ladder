@@ -1,0 +1,9 @@
+"series","country_set","nGN","nGS","shift_GN_minus_GS","test_power"
+"SAUeezDom","EKC_ci",20,36,0,0.097
+"SAUeezDom","EKC_ci",20,36,-0.05,0.371
+"SAUeezDom","EKC_ci",20,36,-0.1,0.785
+"SAUeezDom","EKC_ci",20,36,-0.15,0.97
+"SAUeezDom","EKC_ci",20,36,-0.2,0.991
+"SAUeezDom","EKC_ci",20,36,-0.25,1
+"SAUeezDom","EKC_ci",20,36,-0.3,0.999
+"SAUeezDom","EKC_ci",20,36,-0.4,1

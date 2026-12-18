@@ -1,0 +1,225 @@
+ISO3	Country	Global Group
+ABW	Aruba	Global South
+AFG	Afghanistan	Global South
+AGO	Angola	Global South
+AIA	Anguilla	Global South
+ALB	Albania	Global South
+AND	Andorra	Global North
+ARE	United Arab Emirates	Global South
+ARG	Argentina	Global South
+ARM	Armenia	Global South
+ASM	American Samoa	Global South
+ATG	Antigua and Barbuda	Global South
+AUS	Australia	Global North
+AUT	Austria	Global North
+AZE	Azerbaijan	Global South
+BDI	Burundi	Global South
+BEL	Belgium	Global North
+BEN	Benin	Global South
+BES	"Bonaire, Sint Eustatius and Saba"	Global South
+BFA	Burkina Faso	Global South
+BGD	Bangladesh	Global South
+BGR	Bulgaria	Global North
+BHR	Bahrain	Global South
+BHS	Bahamas	Global South
+BIH	Bosnia and Herzegovina	Global South
+BLR	Belarus	Global South
+BLZ	Belize	Global South
+BMU	Bermuda	Global North
+BOL	Bolivia	Global South
+BRA	Brazil	Global South
+BRB	Barbados	Global South
+BRN	Brunei Darussalam	Global South
+BTN	Bhutan	Global South
+BWA	Botswana	Global South
+CAF	Central African Republic	Global South
+CAN	Canada	Global North
+CHE	Switzerland	Global North
+CHL	Chile	Global South
+CHN	China	Global South
+CIV	Côte d'Ivoire	Global South
+CMR	Cameroon	Global South
+COD	"Congo, Democratic Republic of the"	Global South
+COG	Congo	Global South
+COK	Cook Islands	Global South
+COL	Colombia	Global South
+COM	Comoros	Global South
+CPV	Cabo Verde	Global South
+CRI	Costa Rica	Global South
+CUB	Cuba	Global South
+CUW	Curaçao	Global South
+CYM	Cayman Islands	Global South
+CYP	Cyprus	Global North
+CZE	Czechia	Global North
+DEU	Germany	Global North
+DJI	Djibouti	Global South
+DMA	Dominica	Global South
+DNK	Denmark	Global North
+DOM	Dominican Republic	Global South
+DZA	Algeria	Global South
+ECU	Ecuador	Global South
+EGY	Egypt	Global South
+ERI	Eritrea	Global South
+ESP	Spain	Global North
+EST	Estonia	Global North
+ETH	Ethiopia	Global South
+FIN	Finland	Global North
+FJI	Fiji	Global South
+FLK	Falkland Islands	Global North
+FRA	France	Global North
+FRO	Faroe Islands	Global North
+FSM	Micronesia	Global South
+GAB	Gabon	Global South
+GBR	United Kingdom	Global North
+GEO	Georgia	Global South
+GHA	Ghana	Global South
+GIB	Gibraltar	Global North
+GIN	Guinea	Global South
+GMB	Gambia	Global South
+GNB	Guinea-Bissau	Global South
+GNQ	Equatorial Guinea	Global South
+GRC	Greece	Global North
+GRD	Grenada	Global South
+GRL	Greenland	Global North
+GTM	Guatemala	Global South
+GUF	French Guiana	Global South
+GUM	Guam	Global South
+GUY	Guyana	Global South
+HKG	Hong Kong	Global South
+HND	Honduras	Global South
+HRV	Croatia	Global North
+HTI	Haiti	Global South
+HUN	Hungary	Global North
+IDN	Indonesia	Global South
+IND	India	Global South
+IRL	Ireland	Global North
+IRN	Iran	Global South
+IRQ	Iraq	Global South
+ISL	Iceland	Global North
+ISR	Israel	Global North
+ITA	Italy	Global North
+JAM	Jamaica	Global South
+JOR	Jordan	Global South
+JPN	Japan	Global North
+KAZ	Kazakhstan	Global South
+KEN	Kenya	Global South
+KGZ	Kyrgyzstan	Global South
+KHM	Cambodia	Global South
+KIR	Kiribati	Global South
+KNA	Saint Kitts and Nevis	Global South
+KOR	"Korea, Republic of"	Global North
+KWT	Kuwait	Global South
+LAO	Lao People's Democratic Republic	Global South
+LBN	Lebanon	Global South
+LBR	Liberia	Global South
+LBY	Libya	Global South
+LCA	Saint Lucia	Global South
+LIE	Liechtenstein	Global North
+LKA	Sri Lanka	Global South
+LSO	Lesotho	Global South
+LTU	Lithuania	Global North
+LUX	Luxembourg	Global North
+LVA	Latvia	Global North
+MAC	Macao	Global South
+MAR	Morocco	Global South
+MCO	Monaco	Global North
+MDA	Moldova	Global South
+MDG	Madagascar	Global South
+MDV	Maldives	Global South
+MEX	Mexico	Global South
+MHL	Marshall Islands	Global South
+MKD	North Macedonia	Global South
+MLI	Mali	Global South
+MLT	Malta	Global North
+MMR	Myanmar	Global South
+MNE	Montenegro	Global South
+MNG	Mongolia	Global South
+MNP	Northern Mariana Islands	Global South
+MOZ	Mozambique	Global South
+MRT	Mauritania	Global South
+MSR	Montserrat	Global South
+MTQ	Martinique	Global South
+MUS	Mauritius	Global South
+MWI	Malawi	Global South
+MYS	Malaysia	Global South
+NAM	Namibia	Global South
+NCL	New Caledonia	Global South
+NER	Niger	Global South
+NGA	Nigeria	Global South
+NIC	Nicaragua	Global South
+NIU	Niue	Global South
+NLD	Netherlands	Global North
+NOR	Norway	Global North
+NPL	Nepal	Global South
+NRU	Nauru	Global South
+NZL	New Zealand	Global North
+OMN	Oman	Global South
+PAK	Pakistan	Global South
+PAN	Panama	Global South
+PER	Peru	Global South
+PHL	Philippines	Global South
+PLW	Palau	Global South
+PNG	Papua New Guinea	Global South
+POL	Poland	Global North
+PRI	Puerto Rico	Global South
+PRK	"Korea, Democratic People's Rep."	Global South
+PRT	Portugal	Global North
+PRY	Paraguay	Global South
+PSE	"Palestine, State of"	Global South
+PYF	French Polynesia	Global South
+QAT	Qatar	Global South
+REU	Réunion	Global South
+ROU	Romania	Global North
+RUS	Russian Federation	Global South
+RWA	Rwanda	Global South
+SAU	Saudi Arabia	Global South
+SDN	Sudan	Global South
+SEN	Senegal	Global South
+SGP	Singapore	Global South
+SLB	Solomon Islands	Global South
+SLE	Sierra Leone	Global South
+SLV	El Salvador	Global South
+SMR	San Marino	Global North
+SOM	Somalia	Global South
+SPM	Saint Pierre and Miquelon	Global North
+SRB	Serbia	Global South
+SSD	South Sudan	Global South
+STP	Sao Tome and Principe	Global South
+SUR	Suriname	Global South
+SVK	Slovakia	Global North
+SVN	Slovenia	Global North
+SWE	Sweden	Global North
+SWZ	Eswatini	Global South
+SYC	Seychelles	Global South
+SYR	Syrian Arab Republic	Global South
+TCA	Turks and Caicos Islands	Global South
+TCD	Chad	Global South
+TGO	Togo	Global South
+THA	Thailand	Global South
+TJK	Tajikistan	Global South
+TKM	Turkmenistan	Global South
+TLS	Timor-Leste	Global South
+TON	Tonga	Global South
+TTO	Trinidad and Tobago	Global South
+TUN	Tunisia	Global South
+TUR	Turkey	Global South
+TUV	Tuvalu	Global South
+TWN	Taiwan	Global South
+TZA	Tanzania	Global South
+UGA	Uganda	Global South
+UKR	Ukraine	Global South
+URY	Uruguay	Global South
+USA	United States	Global North
+UZB	Uzbekistan	Global South
+VAT	Holy See (Vatican City)	Global North
+VCT	Saint Vincent and the Grenadines	Global South
+VEN	Venezuela	Global South
+VGB	"Virgin Islands, British"	Global South
+VIR	"Virgin Islands, U.S."	Global South
+VNM	Viet Nam	Global South
+VUT	Vanuatu	Global South
+WSM	Samoa	Global South
+YEM	Yemen	Global South
+ZAF	South Africa	Global South
+ZMB	Zambia	Global South
+ZWE	Zimbabwe	Global South

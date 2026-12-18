@@ -1,0 +1,135 @@
+Country Name	ISO3
+Afghanistan	AFG
+Algeria	DZA
+Angola	AGO
+Antigua and Barbuda	ATG
+Argentina	ARG
+Azerbaijan	AZE
+Bahamas	BHS
+Bahrain	BHR
+Bangladesh	BGD
+Barbados	BRB
+Belize	BLZ
+Benin	BEN
+Bhutan	BTN
+Bolivia	BOL
+Botswana	BWA
+Brazil	BRA
+Brunei Darussalam	BRN
+Burkina Faso	BFA
+Burundi	BDI
+Cabo Verde	CPV
+Cambodia	KHM
+Cameroon	CMR
+Central African Republic	CAF
+Chad	TCD
+Chile	CHL
+China	CHN
+Colombia	COL
+Comoros	COM
+Congo	COG
+Costa Rica	CRI
+C™te d'Ivoire	CIV
+Cuba	CUB
+D.P.R. Korea	PRK
+D.R. Congo	COD
+Djibouti	DJI
+Dominica	DMA
+Dominican Republic	DOM
+Ecuador	ECU
+Egypt	EGY
+El Salvador	SLV
+Equatorial Guinea	GNQ
+Eritrea	ERI
+Eswatini	SWZ
+Ethiopia	ETH
+Fiji	FJI
+Gabon	GAB
+Gambia	GMB
+Ghana	GHA
+Grenada	GRD
+Guatemala	GTM
+Guinea	GIN
+Guinea-Bissau	GNB
+Guyana	GUY
+Haiti	HTI
+Honduras	HND
+India	IND
+Indonesia	IDN
+Iran	IRN
+Iraq	IRQ
+Jamaica	JAM
+Jordan	JOR
+Kenya	KEN
+Kiribati	KIR
+Kuwait	KWT
+Lao PDR	LAO
+Lebanon	LBN
+Lesotho	LSO
+Liberia	LBR
+Libya	LBY
+Madagascar	MDG
+Malawi	MWI
+Malaysia	MYS
+Maldives	MDV
+Mali	MLI
+Marshall Islands	MHL
+Mauritania	MRT
+Mauritius	MUS
+Micronesia	FSM
+Mongolia	MNG
+Morocco	MAR
+Mozambique	MOZ
+Myanmar	MMR
+Namibia	NAM
+Nauru	NRU
+Nepal	NPL
+Nicaragua	NIC
+Niger	NER
+Nigeria	NGA
+Oman	OMN
+Pakistan	PAK
+Panama	PAN
+Papua New Guinea	PNG
+Paraguay	PRY
+Peru	PER
+Philippines	PHL
+Qatar	QAT
+Rwanda	RWA
+Saint Kitts and Nevis	KNA
+Saint Lucia	LCA
+St. Vincent & Grenadines	VCT
+Samoa	WSM
+Sao Tome and Principe	STP
+Saudi Arabia	SAU
+Senegal	SEN
+Seychelles	SYC
+Sierra Leone	SLE
+Singapore	SGP
+Solomon Islands	SLB
+Somalia	SOM
+South Africa	ZAF
+South Sudan	SSD
+Sri Lanka	LKA
+State of Palestine	PSE
+Sudan	SDN
+Suriname	SUR
+Syrian Arab Republic	SYR
+Tajikistan	TJK
+Thailand	THA
+Timor-Leste	TLS
+Togo	TGO
+Tonga	TON
+Trinidad and Tobago	TTO
+Tunisia	TUN
+Turkmenistan	TKM
+Uganda	UGA
+United Arab Emirates	ARE
+U.R. Tanzania	TZA
+Uruguay	URY
+Vanuatu	VUT
+Venezuela	VEN
+Viet Nam	VNM
+Yemen	YEM
+Zambia	ZMB
+Zimbabwe	ZWE

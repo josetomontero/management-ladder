@@ -1,0 +1,9 @@
+"series","country_set","nGN","nGS","shift_GN_minus_GS","test_power"
+"SAU","EKC_ci",23,30,0,0.051
+"SAU","EKC_ci",23,30,-0.05,0.095
+"SAU","EKC_ci",23,30,-0.1,0.266
+"SAU","EKC_ci",23,30,-0.15,0.574
+"SAU","EKC_ci",23,30,-0.2,0.789
+"SAU","EKC_ci",23,30,-0.25,0.93
+"SAU","EKC_ci",23,30,-0.3,0.98
+"SAU","EKC_ci",23,30,-0.4,0.999

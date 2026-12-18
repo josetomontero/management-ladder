@@ -1,0 +1,9 @@
+"series","country_set","nGN","nGS","shift_GN_minus_GS","test_power"
+"FAOmar","EKC_ci",24,23,0,0.108
+"FAOmar","EKC_ci",24,23,-0.05,0.049
+"FAOmar","EKC_ci",24,23,-0.1,0.109
+"FAOmar","EKC_ci",24,23,-0.15,0.303
+"FAOmar","EKC_ci",24,23,-0.2,0.584
+"FAOmar","EKC_ci",24,23,-0.25,0.774
+"FAOmar","EKC_ci",24,23,-0.3,0.934
+"FAOmar","EKC_ci",24,23,-0.4,0.993

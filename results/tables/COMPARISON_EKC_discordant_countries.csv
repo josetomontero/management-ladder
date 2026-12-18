@@ -1,0 +1,23 @@
+"iso3","country","group","only","reason_in_other_series","bp_FAOmar","bp_SAU","delta_post_FAOmar","delta_post_SAU","davies_FAOmar","davies_SAU"
+"GBR","United Kingdom","Global North","FAOmar only","slope pre<=0 (-0.1)",16553,31451,-0.165,-0.387,4.1e-05,8e-09
+"LTU","Lithuania","Global North","FAOmar only","Davies p=0.1 (>=0.05)",18632,12666,-0.371,-0.134,0.0024,0.1
+"NZL","New Zealand","Global North","FAOmar only","slope post>=0 (0.35)",28769,25940,-0.309,0.106,1.2e-07,3.7e-05
+"ARG","Argentina","Global South","FAOmar only","slope post>=0 (0.31)",6507,5239,-0.015,0.093,5.6e-18,2.5e-19
+"FJI","Fiji","Global South","FAOmar only","Davies p=0.18 (>=0.05)",7244,3780,-0.038,-0.094,7.3e-09,0.18
+"LBR","Liberia","Global South","FAOmar only","Davies p=0.094 (>=0.05); slope post>=0 (0.03)",1488,1228,-0.531,0.009,6.6e-07,0.094
+"TGO","Togo","Global South","FAOmar only","Davies p=0.63 (>=0.05)",1236,1754,-0.179,-0.12,0.041,0.63
+"TON","Tonga","Global South","FAOmar only","slope pre<=0 (-0.63); slope post>=0 (0.56)",3810,2995,-0.721,0.167,3.7e-08,0.0024
+"MLT","Malta","Global North","SAU only","slope post>=0 (1.29)",25752,24465,0.388,-1.097,0.026,1.2e-17
+"SVN","Slovenia","Global North","SAU only","slope pre<=0 (-2.28)",28919,28279,-2.186,-4.807,0.023,0.0084
+"BRN","Brunei","Global South","SAU only","Davies p=1 (>=0.05); breakpoint CI outside the range",67557,80005,-0.243,-0.539,1,0.00015
+"CHL","Chile","Global South","SAU only","slope post>=0 (0.2)",6695,6662,0.059,-0.005,3.7e-13,3.1e-13
+"CIV","Côte d’Ivoire","Global South","SAU only","slope post>=0 (0.22)",2488,3143,0.066,-0.34,0.0082,0.002
+"COL","Colombia","Global South","SAU only","slope post>=0 (0.91)",4188,4301,0.274,-0.201,3.7e-05,2.7e-09
+"ECU","Ecuador","Global South","SAU only","slope post>=0 (0.58)",5720,7172,0.174,-0.632,3.9e-21,3.1e-15
+"GAB","Gabon","Global South","SAU only","slope post>=0 (0.18)",8577,8627,0.054,-0.119,0.0027,5.7e-07
+"GIN","Guinea","Global South","SAU only","Davies p=0.24 (>=0.05)",2082,2058,-1.837,-0.582,0.24,0.025
+"IRN","Iran","Global South","SAU only","Davies p=0.8 (>=0.05); breakpoint CI outside the range",14479,14496,-0.19,-0.367,0.8,0.04
+"LBY","Libya","Global South","SAU only","Davies p=0.29 (>=0.05); slope post>=0 (0.18)",20617,20617,0.055,-0.017,0.29,0.02
+"TTO","Trinidad & Tobago","Global South","SAU only","slope post>=0 (0.53)",10560,12354,0.16,-0.028,0.0011,1.2e-05
+"TWN","Taiwan","Global South","SAU only","slope post>=0 (0.22)",5199,6392,0.067,-0.004,3.2e-22,4.3e-21
+"WSM","Samoa","Global South","SAU only","slope post>=0 (0.13)",2910,2932,0.04,-0.183,6.4e-09,1.1e-11

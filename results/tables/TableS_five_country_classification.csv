@@ -1,0 +1,9 @@
+"series","classification","GN_yes","GN_n","GS_yes","GS_n","pct_GN","pct_GS","fisher_p"
+"FAOmar","main (Europe in the Global North)",24,37,23,107,64.8648648648649,21.4953271028037,3.40329786885532e-06
+"FAOmar","original file (five European countries in the Global South)",24,32,23,112,75,20.5357142857143,2.37187769921925e-08
+"SAU","main (Europe in the Global North)",23,37,30,108,62.1621621621622,27.7777777777778,0.000305164986593093
+"SAU","original file (five European countries in the Global South)",23,32,30,113,71.875,26.5486725663717,5.73686945043574e-06
+"SAUeez","main (Europe in the Global North)",22,37,37,108,59.4594594594595,34.2592592592593,0.0111434561104189
+"SAUeez","original file (five European countries in the Global South)",21,32,38,113,65.625,33.6283185840708,0.00193177922737799
+"SAUeezDom","main (Europe in the Global North)",20,37,36,108,54.0540540540541,33.3333333333333,0.0318154030883074
+"SAUeezDom","original file (five European countries in the Global South)",20,32,36,113,62.5,31.858407079646,0.00349492271769058

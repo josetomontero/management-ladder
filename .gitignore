@@ -1,0 +1,19 @@
+# build folders and temporary files
+Supplement_build/
+Rplots.pdf
+.DS_Store
+.Rhistory
+.RData
+__pycache__/
+# PDF copies of intermediate figures (the PNG files are tracked)
+figures/original_*/*.pdf
+# large raw data (see data_raw/README.md)
+data_raw/Capture_2025/
+data_raw/SAU_GLOBAL_1_*/
+data_raw/*.RData
+data_raw/master_all_data.txt
+data_raw/Global_Trade_Aggregated_Quantity_English.csv
+# copies written once by 20_governance_income.R before the governance patch (they keep the earlier country groups)
+results/*/country_results_before_wgi_patch.csv
+# logs written by the figure runner scripts (run_08_*.sh)
+results/log_*.txt

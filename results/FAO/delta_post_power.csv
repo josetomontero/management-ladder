@@ -1,0 +1,9 @@
+"series","country_set","nGN","nGS","shift_GN_minus_GS","test_power"
+"FAO","EKC_ci",24,23,0,0.134
+"FAO","EKC_ci",24,23,-0.05,0.055
+"FAO","EKC_ci",24,23,-0.1,0.085
+"FAO","EKC_ci",24,23,-0.15,0.317
+"FAO","EKC_ci",24,23,-0.2,0.608
+"FAO","EKC_ci",24,23,-0.25,0.823
+"FAO","EKC_ci",24,23,-0.3,0.943
+"FAO","EKC_ci",24,23,-0.4,0.994

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite the article and this repository."
+title: "Code and derived data for: Decoupling of Fishing Intensity from Economic Growth across 144 Countries"
+type: software
+authors:
+  - family-names: Montero
+    given-names: Jose T.
+    orcid: "https://orcid.org/0000-0002-8212-2807"
+  - family-names: Rezende
+    given-names: Enrico L.
+  - family-names: Gozzer-Wuest
+    given-names: Renato
+  - family-names: Muñoz
+    given-names: Manuel
+  - family-names: Riquelme
+    given-names: Carlos
+  - family-names: Alonso-Población
+    given-names: Enrique
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+  - CC-BY-NC-4.0
+# doi: to be added when the archive DOI is reserved
+repository-code: "https://github.com/josetomontero/management-ladder"

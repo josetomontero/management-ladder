@@ -1,0 +1,219 @@
+Country	ISO3	Region	Income_group	Income_class	Global_group
+American Samoa	ASM	East Asia & Pacific	High income	HIC	Global North
+Andorra	AND	Europe & Central Asia	High income	HIC	Global North
+Antigua and Barbuda	ATG	Latin America & Caribbean	High income	HIC	Global North
+Aruba	ABW	Latin America & Caribbean	High income	HIC	Global North
+Australia	AUS	East Asia & Pacific	High income	HIC	Global North
+Austria	AUT	Europe & Central Asia	High income	HIC	Global North
+"Bahamas, The"	BHS	Latin America & Caribbean	High income	HIC	Global North
+Bahrain	BHR	Middle East & North Africa	High income	HIC	Global North
+Barbados	BRB	Latin America & Caribbean	High income	HIC	Global North
+Belgium	BEL	Europe & Central Asia	High income	HIC	Global North
+Bermuda	BMU	North America	High income	HIC	Global North
+British Virgin Islands	VGB	Latin America & Caribbean	High income	HIC	Global North
+Brunei Darussalam	BRN	East Asia & Pacific	High income	HIC	Global North
+Bulgaria	BGR	Europe & Central Asia	High income	HIC	Global North
+Canada	CAN	North America	High income	HIC	Global North
+Cayman Islands	CYM	Latin America & Caribbean	High income	HIC	Global North
+Channel Islands	CHI	Europe & Central Asia	High income	HIC	Global North
+Chile	CHL	Latin America & Caribbean	High income	HIC	Global North
+Croatia	HRV	Europe & Central Asia	High income	HIC	Global North
+Curaçao	CUW	Latin America & Caribbean	High income	HIC	Global North
+Cyprus	CYP	Europe & Central Asia	High income	HIC	Global North
+Czechia	CZE	Europe & Central Asia	High income	HIC	Global North
+Denmark	DNK	Europe & Central Asia	High income	HIC	Global North
+Estonia	EST	Europe & Central Asia	High income	HIC	Global North
+Faroe Islands	FRO	Europe & Central Asia	High income	HIC	Global North
+Finland	FIN	Europe & Central Asia	High income	HIC	Global North
+France	FRA	Europe & Central Asia	High income	HIC	Global North
+French Polynesia	PYF	East Asia & Pacific	High income	HIC	Global North
+Germany	DEU	Europe & Central Asia	High income	HIC	Global North
+Gibraltar	GIB	Europe & Central Asia	High income	HIC	Global North
+Greece	GRC	Europe & Central Asia	High income	HIC	Global North
+Greenland	GRL	Europe & Central Asia	High income	HIC	Global North
+Guam	GUM	East Asia & Pacific	High income	HIC	Global North
+Guyana	GUY	Latin America & Caribbean	High income	HIC	Global North
+"Hong Kong SAR, China"	HKG	East Asia & Pacific	High income	HIC	Global North
+Hungary	HUN	Europe & Central Asia	High income	HIC	Global North
+Iceland	ISL	Europe & Central Asia	High income	HIC	Global North
+Ireland	IRL	Europe & Central Asia	High income	HIC	Global North
+Isle of Man	IMN	Europe & Central Asia	High income	HIC	Global North
+Israel	ISR	Middle East & North Africa	High income	HIC	Global North
+Italy	ITA	Europe & Central Asia	High income	HIC	Global North
+Japan	JPN	East Asia & Pacific	High income	HIC	Global North
+"Korea, Rep."	KOR	East Asia & Pacific	High income	HIC	Global North
+Kuwait	KWT	Middle East & North Africa	High income	HIC	Global North
+Latvia	LVA	Europe & Central Asia	High income	HIC	Global North
+Liechtenstein	LIE	Europe & Central Asia	High income	HIC	Global North
+Lithuania	LTU	Europe & Central Asia	High income	HIC	Global North
+Luxembourg	LUX	Europe & Central Asia	High income	HIC	Global North
+"Macao SAR, China"	MAC	East Asia & Pacific	High income	HIC	Global North
+Malta	MLT	Middle East & North Africa	High income	HIC	Global North
+Monaco	MCO	Europe & Central Asia	High income	HIC	Global North
+Nauru	NRU	East Asia & Pacific	High income	HIC	Global North
+Netherlands	NLD	Europe & Central Asia	High income	HIC	Global North
+New Caledonia	NCL	East Asia & Pacific	High income	HIC	Global North
+New Zealand	NZL	East Asia & Pacific	High income	HIC	Global North
+Northern Mariana Islands	MNP	East Asia & Pacific	High income	HIC	Global North
+Norway	NOR	Europe & Central Asia	High income	HIC	Global North
+Oman	OMN	Middle East & North Africa	High income	HIC	Global North
+Palau	PLW	East Asia & Pacific	High income	HIC	Global North
+Panama	PAN	Latin America & Caribbean	High income	HIC	Global North
+Poland	POL	Europe & Central Asia	High income	HIC	Global North
+Portugal	PRT	Europe & Central Asia	High income	HIC	Global North
+Puerto Rico	PRI	Latin America & Caribbean	High income	HIC	Global North
+Qatar	QAT	Middle East & North Africa	High income	HIC	Global North
+Romania	ROU	Europe & Central Asia	High income	HIC	Global North
+Russian Federation	RUS	Europe & Central Asia	High income	HIC	Global North
+San Marino	SMR	Europe & Central Asia	High income	HIC	Global North
+Saudi Arabia	SAU	Middle East & North Africa	High income	HIC	Global North
+Seychelles	SYC	Sub-Saharan Africa	High income	HIC	Global North
+Singapore	SGP	East Asia & Pacific	High income	HIC	Global North
+Sint Maarten (Dutch part)	SXM	Latin America & Caribbean	High income	HIC	Global North
+Slovak Republic	SVK	Europe & Central Asia	High income	HIC	Global North
+Slovenia	SVN	Europe & Central Asia	High income	HIC	Global North
+Spain	ESP	Europe & Central Asia	High income	HIC	Global North
+St. Kitts and Nevis	KNA	Latin America & Caribbean	High income	HIC	Global North
+St. Martin (French part)	MAF	Latin America & Caribbean	High income	HIC	Global North
+Sweden	SWE	Europe & Central Asia	High income	HIC	Global North
+Switzerland	CHE	Europe & Central Asia	High income	HIC	Global North
+"Taiwan, China"	TWN	East Asia & Pacific	High income	HIC	Global North
+Trinidad and Tobago	TTO	Latin America & Caribbean	High income	HIC	Global North
+Turks and Caicos Islands	TCA	Latin America & Caribbean	High income	HIC	Global North
+United Arab Emirates	ARE	Middle East & North Africa	High income	HIC	Global North
+United Kingdom	GBR	Europe & Central Asia	High income	HIC	Global North
+United States	USA	North America	High income	HIC	Global North
+Uruguay	URY	Latin America & Caribbean	High income	HIC	Global North
+Virgin Islands (U.S.)	VIR	Latin America & Caribbean	High income	HIC	Global North
+Afghanistan	AFG	South Asia	Low income	LIC	Global South
+Albania	ALB	Europe & Central Asia	Upper middle income	UMIC	Global South
+Algeria	DZA	Middle East & North Africa	Upper middle income	UMIC	Global South
+Angola	AGO	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Argentina	ARG	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Armenia	ARM	Europe & Central Asia	Upper middle income	UMIC	Global South
+Azerbaijan	AZE	Europe & Central Asia	Upper middle income	UMIC	Global South
+Bangladesh	BGD	South Asia	Lower middle income	LMIC	Global South
+Belarus	BLR	Europe & Central Asia	Upper middle income	UMIC	Global South
+Belize	BLZ	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Benin	BEN	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Bhutan	BTN	South Asia	Lower middle income	LMIC	Global South
+Bolivia	BOL	Latin America & Caribbean	Lower middle income	LMIC	Global South
+Bosnia and Herzegovina	BIH	Europe & Central Asia	Upper middle income	UMIC	Global South
+Botswana	BWA	Sub-Saharan Africa	Upper middle income	UMIC	Global South
+Brazil	BRA	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Burkina Faso	BFA	Sub-Saharan Africa	Low income	LIC	Global South
+Burundi	BDI	Sub-Saharan Africa	Low income	LIC	Global South
+Cabo Verde	CPV	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Cambodia	KHM	East Asia & Pacific	Lower middle income	LMIC	Global South
+Cameroon	CMR	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Central African Republic	CAF	Sub-Saharan Africa	Low income	LIC	Global South
+Chad	TCD	Sub-Saharan Africa	Low income	LIC	Global South
+China	CHN	East Asia & Pacific	Upper middle income	UMIC	Global South
+Colombia	COL	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Comoros	COM	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+"Congo, Dem. Rep."	COD	Sub-Saharan Africa	Low income	LIC	Global South
+"Congo, Rep."	COG	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Costa Rica	CRI	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Cuba	CUB	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Côte d’Ivoire	CIV	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Djibouti	DJI	Middle East & North Africa	Lower middle income	LMIC	Global South
+Dominica	DMA	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Dominican Republic	DOM	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Ecuador	ECU	Latin America & Caribbean	Upper middle income	UMIC	Global South
+"Egypt, Arab Rep."	EGY	Middle East & North Africa	Lower middle income	LMIC	Global South
+El Salvador	SLV	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Equatorial Guinea	GNQ	Sub-Saharan Africa	Upper middle income	UMIC	Global South
+Eritrea	ERI	Sub-Saharan Africa	Low income	LIC	Global South
+Eswatini	SWZ	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Ethiopia	ETH	Sub-Saharan Africa	Low income	LIC	Global South
+Fiji	FJI	East Asia & Pacific	Upper middle income	UMIC	Global South
+Gabon	GAB	Sub-Saharan Africa	Upper middle income	UMIC	Global South
+"Gambia, The"	GMB	Sub-Saharan Africa	Low income	LIC	Global South
+Georgia	GEO	Europe & Central Asia	Upper middle income	UMIC	Global South
+Ghana	GHA	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Grenada	GRD	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Guatemala	GTM	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Guinea	GIN	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Guinea-Bissau	GNB	Sub-Saharan Africa	Low income	LIC	Global South
+Haiti	HTI	Latin America & Caribbean	Lower middle income	LMIC	Global South
+Honduras	HND	Latin America & Caribbean	Lower middle income	LMIC	Global South
+India	IND	South Asia	Lower middle income	LMIC	Global South
+Indonesia	IDN	East Asia & Pacific	Upper middle income	UMIC	Global South
+"Iran, Islamic Rep."	IRN	Middle East & North Africa	Upper middle income	UMIC	Global South
+Iraq	IRQ	Middle East & North Africa	Upper middle income	UMIC	Global South
+Jamaica	JAM	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Jordan	JOR	Middle East & North Africa	Lower middle income	LMIC	Global South
+Kazakhstan	KAZ	Europe & Central Asia	Upper middle income	UMIC	Global South
+Kenya	KEN	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Kiribati	KIR	East Asia & Pacific	Lower middle income	LMIC	Global South
+"Korea, Dem. People's Rep."	PRK	East Asia & Pacific	Low income	LIC	Global South
+Kosovo	XKX	Europe & Central Asia	Upper middle income	UMIC	Global South
+Kyrgyz Republic	KGZ	Europe & Central Asia	Lower middle income	LMIC	Global South
+Lao PDR	LAO	East Asia & Pacific	Lower middle income	LMIC	Global South
+Lebanon	LBN	Middle East & North Africa	Lower middle income	LMIC	Global South
+Lesotho	LSO	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Liberia	LBR	Sub-Saharan Africa	Low income	LIC	Global South
+Libya	LBY	Middle East & North Africa	Upper middle income	UMIC	Global South
+Madagascar	MDG	Sub-Saharan Africa	Low income	LIC	Global South
+Malawi	MWI	Sub-Saharan Africa	Low income	LIC	Global South
+Malaysia	MYS	East Asia & Pacific	Upper middle income	UMIC	Global South
+Maldives	MDV	South Asia	Upper middle income	UMIC	Global South
+Mali	MLI	Sub-Saharan Africa	Low income	LIC	Global South
+Marshall Islands	MHL	East Asia & Pacific	Upper middle income	UMIC	Global South
+Mauritania	MRT	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Mauritius	MUS	Sub-Saharan Africa	Upper middle income	UMIC	Global South
+Mexico	MEX	Latin America & Caribbean	Upper middle income	UMIC	Global South
+"Micronesia, Fed. Sts."	FSM	East Asia & Pacific	Lower middle income	LMIC	Global South
+Moldova	MDA	Europe & Central Asia	Upper middle income	UMIC	Global South
+Mongolia	MNG	East Asia & Pacific	Upper middle income	UMIC	Global South
+Montenegro	MNE	Europe & Central Asia	Upper middle income	UMIC	Global South
+Morocco	MAR	Middle East & North Africa	Lower middle income	LMIC	Global South
+Mozambique	MOZ	Sub-Saharan Africa	Low income	LIC	Global South
+Myanmar	MMR	East Asia & Pacific	Lower middle income	LMIC	Global South
+Namibia	NAM	Sub-Saharan Africa	Upper middle income	UMIC	Global South
+Nepal	NPL	South Asia	Lower middle income	LMIC	Global South
+Nicaragua	NIC	Latin America & Caribbean	Lower middle income	LMIC	Global South
+Niger	NER	Sub-Saharan Africa	Low income	LIC	Global South
+Nigeria	NGA	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+North Macedonia	MKD	Europe & Central Asia	Upper middle income	UMIC	Global South
+Pakistan	PAK	South Asia	Lower middle income	LMIC	Global South
+Papua New Guinea	PNG	East Asia & Pacific	Lower middle income	LMIC	Global South
+Paraguay	PRY	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Peru	PER	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Philippines	PHL	East Asia & Pacific	Lower middle income	LMIC	Global South
+Rwanda	RWA	Sub-Saharan Africa	Low income	LIC	Global South
+Samoa	WSM	East Asia & Pacific	Lower middle income	LMIC	Global South
+Senegal	SEN	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Serbia	SRB	Europe & Central Asia	Upper middle income	UMIC	Global South
+Sierra Leone	SLE	Sub-Saharan Africa	Low income	LIC	Global South
+Solomon Islands	SLB	East Asia & Pacific	Lower middle income	LMIC	Global South
+Somalia	SOM	Sub-Saharan Africa	Low income	LIC	Global South
+South Africa	ZAF	Sub-Saharan Africa	Upper middle income	UMIC	Global South
+South Sudan	SSD	Sub-Saharan Africa	Low income	LIC	Global South
+Sri Lanka	LKA	South Asia	Lower middle income	LMIC	Global South
+St. Lucia	LCA	Latin America & Caribbean	Upper middle income	UMIC	Global South
+St. Vincent and the Grenadines	VCT	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Sudan	SDN	Sub-Saharan Africa	Low income	LIC	Global South
+Suriname	SUR	Latin America & Caribbean	Upper middle income	UMIC	Global South
+Syrian Arab Republic	SYR	Middle East & North Africa	Low income	LIC	Global South
+São Tomé and Príncipe	STP	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Tajikistan	TJK	Europe & Central Asia	Lower middle income	LMIC	Global South
+Tanzania	TZA	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Thailand	THA	East Asia & Pacific	Upper middle income	UMIC	Global South
+Timor-Leste	TLS	East Asia & Pacific	Lower middle income	LMIC	Global South
+Togo	TGO	Sub-Saharan Africa	Low income	LIC	Global South
+Tonga	TON	East Asia & Pacific	Upper middle income	UMIC	Global South
+Tunisia	TUN	Middle East & North Africa	Lower middle income	LMIC	Global South
+Turkmenistan	TKM	Europe & Central Asia	Upper middle income	UMIC	Global South
+Tuvalu	TUV	East Asia & Pacific	Upper middle income	UMIC	Global South
+Türkiye	TUR	Europe & Central Asia	Upper middle income	UMIC	Global South
+Uganda	UGA	Sub-Saharan Africa	Low income	LIC	Global South
+Ukraine	UKR	Europe & Central Asia	Upper middle income	UMIC	Global South
+Uzbekistan	UZB	Europe & Central Asia	Lower middle income	LMIC	Global South
+Vanuatu	VUT	East Asia & Pacific	Lower middle income	LMIC	Global South
+"Venezuela, RB"	VEN	Latin America & Caribbean	Upper middle income	UMIC until 2021	Global South
+Vietnam	VNM	East Asia & Pacific	Lower middle income	LMIC	Global South
+West Bank and Gaza	PSE	Middle East & North Africa	Lower middle income	LMIC	Global South
+"Yemen, Rep."	YEM	Middle East & North Africa	Low income	LIC	Global South
+Zambia	ZMB	Sub-Saharan Africa	Lower middle income	LMIC	Global South
+Zimbabwe	ZWE	Sub-Saharan Africa	Lower middle income	LMIC	Global South

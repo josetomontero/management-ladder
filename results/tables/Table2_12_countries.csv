@@ -1,0 +1,13 @@
+"Country","ISO3","Group","Breakpoint_income_USD","Delta_post_log10_per_doubling","Pct_change_per_doubling","Davies_p","p_AR1_prewhitened"
+"Portugal","PRT","Global North",5003,-0.177,-33.5,2.85e-10,0.83
+"Germany","DEU","Global North",13838,-0.368,-57.1,1.65e-10,0.22
+"Israel","ISR","Global North",16790,-0.89,-87.1,1.33e-28,0.00467
+"Ireland","IRL","Global North",21893,-0.09,-18.7,1.91e-27,0.395
+"Japan","JPN","Global North",27273,-0.948,-88.7,2.43e-37,0.000333
+"Iceland","ISL","Global North",39552,-0.36,-56.4,8.22e-09,0.0347
+"Brazil","BRA","Global South",4499,-0.05,-10.8,9.12e-28,0.0407
+"Thailand","THA","Global South",4505,-0.181,-34,3.08e-26,0.0647
+"South Africa","ZAF","Global South",7502,-0.434,-63.2,2.5e-06,0.78
+"Costa Rica","CRI","Global South",8180,-0.141,-27.7,9.7e-24,0.355
+"Uruguay","URY","Global South",10097,-0.322,-52.4,2.73e-13,0.41
+"Singapore","SGP","Global South",16299,-0.476,-66.5,2.63e-22,0.48

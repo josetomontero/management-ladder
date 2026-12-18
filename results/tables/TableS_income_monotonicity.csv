@@ -1,0 +1,13 @@
+"series","country_set","GN_yes","GN_n","GS_yes","GS_n","pct_GN","pct_GS","fisher_p"
+"FAOmar","all countries",24,37,23,107,64.8648648648649,21.4953271028037,3.40329786885532e-06
+"FAOmar","nearly monotonic income (rho >= 0.9)",24,34,17,50,70.5882352941177,34,0.00167785717041031
+"FAOmar","non-monotonic income (rho < 0.9)",0,3,6,57,0,10.5263157894737,1
+"SAU","all countries",23,37,30,108,62.1621621621622,27.7777777777778,0.000305164986593093
+"SAU","nearly monotonic income (rho >= 0.9)",22,32,18,50,68.75,36,0.00622665125072679
+"SAU","non-monotonic income (rho < 0.9)",1,5,12,58,20,20.6896551724138,1
+"SAUeez","all countries",22,37,37,108,59.4594594594595,34.2592592592593,0.0111434561104189
+"SAUeez","nearly monotonic income (rho >= 0.9)",22,32,22,50,68.75,44,0.0408572922283546
+"SAUeez","non-monotonic income (rho < 0.9)",0,5,15,58,0,25.8620689655172,0.326378849902409
+"SAUeezDom","all countries",20,37,36,108,54.0540540540541,33.3333333333333,0.0318154030883074
+"SAUeezDom","nearly monotonic income (rho >= 0.9)",19,32,25,50,59.375,50,0.497608580498013
+"SAUeezDom","non-monotonic income (rho < 0.9)",1,5,11,58,20,18.9655172413793,1
